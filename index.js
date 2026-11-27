@@ -370,3 +370,4 @@ app.listen(PORT, () => {
   console.log(`â SendPulse MCP server rodando na porta ${PORT}`);
   console.log(`   SP_CLIENT_ID configurado: ${SP_CLIENT_ID ? 'SIM' : 'NÃO â ï¸'}`);
 });
+// v2
